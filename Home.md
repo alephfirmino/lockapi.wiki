@@ -7,6 +7,7 @@ Basic knowledge of Python and asynchronous programming concepts.
 
 ## Installation
 `pip install lockapi`
+
 This command will install the necessary packages for running the code.
 
 ## Using the LockAPIClient
