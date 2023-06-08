@@ -56,15 +56,15 @@ Here's a complete example that demonstrates the usage of both the LockAPIClient 
 
 `from MyLockAPI import LockAPIClient, LockAPIServer`
 
-`# Using the LockAPIServer
-server = LockAPIServer(port=8075)
-await server.start()
-# Make requests to acquire and release locks
-await server.stop()
+`# Using the LockAPIServer`
+`server = LockAPIServer(port=8075)`
+`await server.start()`
+`# Make requests to acquire and release locks`
+`await server.stop()`
 
-# Using the LockAPIClient
-client = LockAPIClient(host='localhost', port=8075)
-lock_id = client.acquire_lock()
-# Perform operations while the lock is acquired
-client.release_lock(lock_id)
-client.close_session()`
+`# Using the LockAPIClient`
+`client = LockAPIClient(host='localhost', port=8075)`
+`lock_id = client.acquire_lock()`
+`# Perform operations while the lock is acquired`
+`client.release_lock(lock_id)`
+`client.close_session()`
