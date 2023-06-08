@@ -55,16 +55,13 @@ The LockAPIServer class provides a server for managing locks using a REST API.
 ## Complete Example
 Here's a complete example that demonstrates the usage of both the LockAPIClient and LockAPIServer classes:
 
-> import httpx
-> from aiohttp import web
-> import nest_asyncio
-> import asyncio
+> from MyLockAPI import LockAPIClient, LockAPIServer
 
-> class LockAPIClient:
->     # ... implementation of the LockAPIClient class ...
-
-> class LockAPIServer:
->     # ... implementation of the LockAPIServer class ...
+> # Using the LockAPIServer
+> server = LockAPIServer(port=8075)
+> await server.start()
+> # Make requests to acquire and release locks
+> await server.stop()
 
 > # Using the LockAPIClient
 > client = LockAPIClient(host='localhost', port=8075)
@@ -72,9 +69,3 @@ Here's a complete example that demonstrates the usage of both the LockAPIClient 
 > # Perform operations while the lock is acquired
 > client.release_lock(lock_id)
 > client.close_session()
-
-> # Using the LockAPIServer
-> server = LockAPIServer(port=8075)
-> await server.start()
-> # Make requests to acquire and release locks
-> await server.stop()
