@@ -6,9 +6,7 @@ Python 3.7 or higher installed on your machine.
 Basic knowledge of Python and asynchronous programming concepts.
 
 ## Installation
-To use the LockAPIClient and LockAPIServer classes, you need to install the required packages. Open your terminal or command prompt and execute the following command:
-
-`pip install aiohttp httpx nest_asyncio`
+`pip install lockapi`
 This command will install the necessary packages for running the code.
 
 ## Using the LockAPIClient
